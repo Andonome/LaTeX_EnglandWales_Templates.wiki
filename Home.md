@@ -10,8 +10,8 @@ This project is to create LaTeX templates that can be used at the Bar of England
 
 # Setup
 
-- [Instructions for Window](windows_setup.md)
-- [Instructions for Mac](mac_setup.md)
-- [Instructions for Ubuntu](ubuntu_setup.md)
+- [Instructions for Window](windows_setup)
+- [Instructions for Mac](mac_setup)
+- [Instructions for Ubuntu](ubuntu_setup)
 
 
