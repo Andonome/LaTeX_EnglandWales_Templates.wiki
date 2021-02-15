@@ -8,5 +8,10 @@ This project is to create LaTeX templates that can be used at the Bar of England
 1. Skeleton Arguments
 1. Opinions
 
+# Setup
+
+- [Instructions for Window](windows_setup.md)
+- [Instructions for Mac](mac_setup.md)
+- [Instructions for Ubuntu](ubuntu_setup.md)
 
 

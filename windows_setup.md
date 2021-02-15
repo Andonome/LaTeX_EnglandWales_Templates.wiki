@@ -2,9 +2,7 @@
 
 1. Download the files [here](https://github.com/passamo9/LaTeX_EnglandWales_Templates/archive/main.zip).
 1. Unzip the file
-1. Download a LaTeX editor
-   * Windows users might try [TexLive Studio](https://www.texstudio.org)
-   * Mac Users might use [MacTex](http://www.tug.org/mactex/)
+1. Download a LaTeX editor such as [TexLive Studio](https://www.texstudio.org)
 1. Open the example document with your LaTeX editor.
 
 ![](https://user-images.githubusercontent.com/52453904/107893545-2a120400-6f2c-11eb-9076-eaa4992a72f0.png)
